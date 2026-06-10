@@ -1,0 +1,6 @@
+{
+  "name": "Mouse Wheel Racer",
+  "description": "マウスのホイールスクロールだけで車を操作し、障害物を避けながらハイスコアを目指す爽快なレーシングゲームです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
